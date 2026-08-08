@@ -6,7 +6,8 @@ class ColorManager {
   ColorManager._();
 
   /// ********************************  PRIMARY COLORS ********************************
-  static const Color primary = Color(0xFF00136B);
+  static const Color primary = Color(0xFF5B5FEF);
+  static const Color secondaryColor = Color(0xFF8B5CF6);
   static const Color primaryLight = Color(0xFFFFFFFF);
   static const Color primaryDark = Color(0xFF000000);
 

@@ -3,8 +3,13 @@ part of 'route_import_path.dart';
 class AppRouter {
   static Route<dynamic> getRoute(RouteSettings routeSettings) {
     switch (routeSettings.name) {
-      case RouteName.homeScreen:
-        return MaterialPageRoute(builder: (_) => HomeScreen());
+      case RouteName.productsScreen:
+        return MaterialPageRoute(builder: (_) => ProductsScreen());
+      // case RouteName.productDetailsScreen:
+      //   final int productId = routeSettings.arguments as int;
+      //   return MaterialPageRoute(
+      //     builder: (_) => ProductDetailsScreen(productId: productId),
+      //   );
 
       default:
         return unDefineRoute();

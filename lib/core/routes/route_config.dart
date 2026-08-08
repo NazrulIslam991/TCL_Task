@@ -5,11 +5,11 @@ class AppRouter {
     switch (routeSettings.name) {
       case RouteName.productsScreen:
         return MaterialPageRoute(builder: (_) => ProductsScreen());
-      // case RouteName.productDetailsScreen:
-      //   final int productId = routeSettings.arguments as int;
-      //   return MaterialPageRoute(
-      //     builder: (_) => ProductDetailsScreen(productId: productId),
-      //   );
+      case RouteName.productDetailsScreen:
+        final int productId = routeSettings.arguments as int;
+        return MaterialPageRoute(
+          builder: (_) => ProductDetailsScreen(productId: productId),
+        );
 
       default:
         return unDefineRoute();

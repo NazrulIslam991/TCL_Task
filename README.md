@@ -33,7 +33,7 @@ You can download and test the app from the link below:
 -  Product List (Image, Title, Price)
 -  Search Products (API-based)
 -  Product Details Screen
-- ️ Pagination (Infinite Scroll)
+- ️ Pagination
 -  Pull-to-Refresh
 - ️ Error State Handling
 -  Empty State Handling

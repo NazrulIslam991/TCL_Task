@@ -1,18 +1,75 @@
-# tcl_task
+# 🛍E-Commerce Product Catalog App – Flutter (TCL Assessment)
 
-A new Flutter project.
+This project is developed as part of a **Flutter Developer technical assessment**.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+##  What I Built
 
-A few resources to get you started if this is your first Flutter project:
+I developed a **Product Catalog App** using Flutter that fetches data from a REST API and displays it in a clean and user-friendly UI.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-# TCL_Task
+## ️ What I Implemented
+
+###  API Integration
+- Fetched product data from:  
+  `https://dummyjson.com/products`
+- Product details API integration
+- Search API integration
+
+---
+
+###  Features
+
+-  Product List (Image, Title, Price)
+-  Search Products (API-based)
+-  Product Details Screen
+- ️ Pagination (Infinite Scroll)
+-  Pull-to-Refresh
+- ️ Error State Handling
+-  Empty State Handling
+-  Dark and Light mode
+
+---
+
+###  State Management
+
+- Used **Riverpod**
+- Managed:
+    - Loading State
+    - Error State
+    - Data State
+
+---
+
+###  Architecture
+
+- Followed **MVVM (Model-View-ViewModel)**
+
+---
+
+###  Theme Support
+
+- Implemented **System-based Dark & Light Mode**
+- UI automatically adapts based on device theme
+
+---
+
+##  Screenshots
+
+###  Light Mode
+<p align="center">
+  <img src="assets/screenshots/l_1.jpeg" width="200" height="450"/>
+  <img src="assets/screenshots/L_2.jpeg" width="200" height="450"/>
+
+</p>
+
+### Dark Mode
+<p align="center">
+  <img src="assets/screenshots/D_1.jpeg" width="200" height="450"/>
+  <img src="assets/screenshots/D_2.jpeg" width="200" height="450"/>
+
+</p>
+---
+

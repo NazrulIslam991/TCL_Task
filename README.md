@@ -1,4 +1,4 @@
-# 🛍E-Commerce Product Catalog App – Flutter (TCL Assessment)
+# E-Commerce Product Catalog App – Flutter (TCL Assessment)
 
 This project is developed as part of a **Flutter Developer technical assessment**.
 
@@ -7,6 +7,15 @@ This project is developed as part of a **Flutter Developer technical assessment*
 ##  What I Built
 
 I developed a **Product Catalog App** using Flutter that fetches data from a REST API and displays it in a clean and user-friendly UI.
+
+---
+
+## 📦 APK Download
+
+You can download and test the app from the link below:
+
+👉 **Download APK:**  
+https://github.com/NazrulIslam991/TCL_Task/releases/tag/v1.0
 
 ---
 

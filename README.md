@@ -10,12 +10,11 @@ I developed a **Product Catalog App** using Flutter that fetches data from a RES
 
 ---
 
-## 📦 APK Download
+##  APK Download
 
 You can download and test the app from the link below:
 
-👉 **Download APK:**  
-https://github.com/NazrulIslam991/TCL_Task/releases/tag/v1.0
+ [⬇️ Download APK (v2.0)](https://github.com/NazrulIslam991/TCL_Task/releases/tag/v2.0)
 
 ---
 
